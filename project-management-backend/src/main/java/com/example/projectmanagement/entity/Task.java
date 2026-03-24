@@ -2,7 +2,7 @@ package com.example.projectmanagement.entity;
 
 import lombok.Data;
 import java.time.LocalDateTime;
-
+// 任务实体类
 @Data
 public class Task {
     private Long id;
